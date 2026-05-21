@@ -1,27 +1,25 @@
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Problem from './components/Problem'
-import Solution from './components/Solution'
-import Process from './components/Process'
-import Testimonials from './components/Testimonials'
-import About from './components/About'
-import FinalCTA from './components/FinalCTA'
-import Footer from './components/Footer'
+import HyroxNavbar from './components/hyrox/HyroxNavbar'
+import HyroxHero from './components/hyrox/HyroxHero'
+import HyroxFormat from './components/hyrox/HyroxFormat'
+import WodGenerator from './components/hyrox/WodGenerator'
+import FreeProgramme from './components/hyrox/FreeProgramme'
+import Competitions from './components/hyrox/Competitions'
+import SiteVision from './components/hyrox/SiteVision'
+import HyroxFooter from './components/hyrox/HyroxFooter'
 
 export default function App() {
   return (
     <div className="overflow-x-hidden">
-      <Navbar />
+      <HyroxNavbar />
       <main>
-        <Hero />
-        <Problem />
-        <Solution />
-        <Process />
-        <Testimonials />
-        <About />
-        <FinalCTA />
+        <HyroxHero />
+        <HyroxFormat />
+        <WodGenerator />
+        <FreeProgramme />
+        <Competitions />
+        <SiteVision />
       </main>
-      <Footer />
+      <HyroxFooter />
     </div>
   )
 }
